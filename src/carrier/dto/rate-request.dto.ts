@@ -176,4 +176,14 @@ export class RateRequestDto {
     @IsOptional()
     @IsEnum(CarrierCode)
     carrier?: CarrierCode;
+
+    @ApiPropertyOptional({
+        example: '12345678',
+        description:
+            'UPS shipper account number for negotiated rates (max 10 chars)',
+    })
+    @IsOptional()
+    @IsString()
+    @MaxLength(10)
+    shipperAccountNumber?: string;
 }

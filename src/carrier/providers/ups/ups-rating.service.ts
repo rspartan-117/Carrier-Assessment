@@ -6,7 +6,7 @@ import { RateRequest, RateQuote, CarrierCode } from '../../models';
 import { CarrierError, CarrierErrorCode } from '../../errors/carrier.error';
 import { UpsAuthService } from './ups-auth.service';
 import { buildUpsRateRequest, parseUpsRateResponse } from './ups-mapper';
-import { UpsRateResponseBody, UpsErrorResponseBody } from './ups-api.types';
+import { UpsRateResponseBody } from './ups-api.types';
 import { UPS_RATING_API_VERSION, UPS_HTTP_TIMEOUT_MS } from './ups.constants';
 
 /**

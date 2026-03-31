@@ -4,7 +4,7 @@ import { ConfigService } from '@nestjs/config';
 import { firstValueFrom } from 'rxjs';
 import { CarrierError, CarrierErrorCode } from '../../errors/carrier.error';
 import { CarrierCode } from '../../models';
-import { UpsOAuthTokenResponse, UpsErrorResponseBody } from './ups-api.types';
+import { UpsOAuthTokenResponse } from './ups-api.types';
 import {
     UPS_TOKEN_EXPIRY_BUFFER_MS,
     UPS_HTTP_TIMEOUT_MS,
